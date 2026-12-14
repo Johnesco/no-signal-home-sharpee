@@ -53,10 +53,9 @@ create the Upper Deck
 ## THE TUG — two rooms. Your ship, your home, and the first thing you lose.
 ## ===========================================================================
 
-create the Tug Cargo Hold
+create the Tug Cargo Hold aka hold
   a room
   in the Salvage Tug
-  aka hold
   south to the Tug Cockpit
 
   first time
@@ -68,10 +67,9 @@ create the Tug Cargo Hold
   shipping containers worn into the shape of a person. The strobe paints
   everything red, then nothing, then red.
 
-create the Tug Cockpit
+create the Tug Cockpit aka cockpit
   a room
   in the Salvage Tug
-  aka cockpit
   north to the Tug Cargo Hold
   south to the Airlock through the pressure hatch
   south is blocked while the docking controls is not sealed: hatch-sealed
@@ -84,9 +82,8 @@ create the Tug Cockpit
 ## --- backstory. First examination of each is a one-shot PC observation —
 ## --- the Chord form of the old MemoryTrait.
 
-create the proximity alarm
-  a thing
-  aka alarm, klaxon
+create the proximity alarm aka alarm, klaxon
+  a thing, singular
   scenery
   in the Tug Cockpit
   states: screaming, silent
@@ -94,9 +91,8 @@ create the proximity alarm
   A proximity klaxon wired into the hull sensors, doing the one job it
   has ever had.
 
-create the alarm button
-  a thing
-  aka button, cutoff
+create the alarm button aka button, cutoff
+  a thing, singular
   scenery, pushable
   in the Tug Cockpit
 
@@ -114,9 +110,8 @@ create the alarm button
       filling the viewport, close enough to read the weld seams.
   end on
 
-create the instrument panel
-  a thing
-  aka instruments, panel, readouts
+create the instrument panel aka instruments, panel, readouts
+  a thing, singular
   scenery
   in the Tug Cockpit
   states: dim, live
@@ -124,9 +119,8 @@ create the instrument panel
   Approach vector, closing rate, attitude. The numbers move while you
   watch them, and none of them move in a direction you like.
 
-create the docking controls
-  a thing
-  aka controls, docking, clamp
+create the docking controls aka controls, docking, clamp
+  a thing, plural
   scenery
   in the Tug Cockpit
   states: approach, maneuvered, connected, sealed
@@ -141,9 +135,8 @@ create the docking controls
       worse this year.
   end after
 
-create the thrusters
+create the thrusters aka thruster, retros
   a thing
-  aka thruster, retros
   scenery, plural
   in the Tug Cockpit
   states: cold, burned
@@ -151,9 +144,8 @@ create the thrusters
   Attitude and braking thrusters. The braking pair have maybe one good
   burn left in them, which is one more than the fuel gauge suggests.
 
-create the pressure readout
-  a thing
-  aka readout, seal gauge
+create the pressure readout aka readout, seal gauge
+  a thing, singular
   scenery
   in the Tug Cockpit
   states: idle, live
@@ -161,9 +153,8 @@ create the pressure readout
   A narrow strip display beside the clamp controls, waiting to be asked a
   question about atmosphere.
 
-create the nav computer
-  a thing
-  aka nav, navcom
+create the nav computer aka nav, navcom
+  a thing, singular
   scenery
   in the Tug Cockpit
   score derelict-identified worth 5
@@ -179,9 +170,8 @@ create the nav computer
       years.
   end after
 
-create the comms system
-  a thing
-  aka comms, radio, transmitter
+create the comms system aka comms, radio, transmitter
+  a thing, singular
   scenery
   in the Tug Cockpit
   score no-signal worth 5
@@ -195,9 +185,8 @@ create the comms system
       Dead. No signal home.
   end after
 
-create the fuel gauge
-  a thing
-  aka gauge, fuel
+create the fuel gauge aka gauge, fuel
+  a thing, singular
   scenery
   in the Tug Cockpit
 
@@ -208,9 +197,8 @@ create the fuel gauge
       Three percent. That is what you get for drifting.
   end after
 
-create the pilot's seat
-  a thing
-  aka seat, chair
+create the pilot's seat aka seat, chair
+  a thing, singular
   scenery
   in the Tug Cockpit
 
@@ -223,17 +211,15 @@ create the pilot's seat
       quite right, but yours.
   end after
 
-create the viewport
-  a thing
-  aka window
+create the viewport aka window
+  a thing, singular
   scenery
   in the Tug Cockpit
 
   Scratched, pitted, and currently full of freighter.
 
-create the shipping crates
+create the shipping crates aka crates, crate
   a thing
-  aka crates, crate
   scenery, plural
   in the Tug Cargo Hold
 
@@ -245,9 +231,8 @@ create the shipping crates
       paperwork.
   end after
 
-create the bedroll
-  a thing
-  aka bedding, nest
+create the bedroll aka bedding, nest
+  a thing, singular
   scenery
   in the Tug Cargo Hold
 
@@ -261,9 +246,8 @@ create the bedroll
 
 ## --- Tug items.
 
-create the flashlight
-  a thing
-  aka torch, lamp
+create the flashlight aka torch, lamp
+  a thing, singular
   light-source, switchable, starts on
   in the Tug Cargo Hold
 
@@ -274,18 +258,16 @@ create the flashlight
       Half charge. You have navigated worse on less.
   end after
 
-create the ration bar
-  a thing
-  aka ration, bar
+create the ration bar aka ration, bar
+  a thing, singular
   edible
   in the Tug Cargo Hold
 
   Meridian Solutions branded, which tells you something about where you
   shop. YOUR PRODUCTIVITY IS YOUR LEGACY, says the wrapper.
 
-create the salvage manifest
-  a thing
-  aka manifest, datapad
+create the salvage manifest aka manifest, datapad
+  a thing, singular
   readable
   in the Tug Cargo Hold
 
@@ -454,17 +436,15 @@ end sequence
 ## Industrial, rough, and the part of the ship that wakes up first.
 ## ===========================================================================
 
-create the pressure hatch
-  a door, openable
+create the pressure hatch aka hatch
+  a door, singular, openable
   starts open
-  aka hatch
 
   A heavy pressure door between your tug and someone else's ship.
 
-create the Airlock
+create the Airlock aka lock
   a room
   in the Lower Deck
-  aka lock
   north to the Tug Cockpit through the pressure hatch
   north is blocked while the docking seal is failed: seal-failed
   south to the Forward Corridor
@@ -485,9 +465,8 @@ create the Airlock
       vacuum.
   end after
 
-create the docking seal
-  a thing
-  aka seal, collar
+create the docking seal aka seal, collar
+  a thing, singular
   scenery
   in the Airlock
   states: holding, failed
@@ -495,18 +474,16 @@ create the docking seal
   The pressure collar joining your tug to The Stillwater — a concertina of
   ribbed alloy doing a job it was rated for two decades ago.
 
-create the inspection window
-  a thing
-  aka porthole
+create the inspection window aka porthole
+  a thing, singular
   scenery
   in the Airlock
 
   A hand-span of scratched glass looking back down the collar toward your
   tug.
 
-create the biohazard sign
-  a thing
-  aka sign, decals
+create the biohazard sign aka sign, decals
+  a thing, singular
   scenery, readable
   in the Airlock
 
@@ -520,10 +497,9 @@ create the biohazard sign
       MERIDIAN SOLUTIONS: PEOPLE FIRST. PROFIT ALWAYS.
   end on
 
-create the Forward Corridor
+create the Forward Corridor aka forward
   a room
   in the Lower Deck
-  aka forward
   north to the Airlock
   south to the Cargo Bay
   east to the Maintenance Shaft
@@ -537,19 +513,17 @@ create the Forward Corridor
     kill the player bad-seal-death when the pressure readout is idle
   end after
 
-create the loose floor panel
-  a thing
-  aka floor plate
+create the loose floor panel aka floor plate
+  a thing, singular
   scenery
   in the Forward Corridor
 
   One plate sits proud of the rest. Lifted, it shows a cable conduit
   running away starboard into the dark.
 
-create the Maintenance Shaft
+create the Maintenance Shaft aka shaft, conduit
   a room, dark
   in the Lower Deck
-  aka shaft, conduit
   west to the Forward Corridor
   south to the Engine Room, one-way
 
@@ -557,9 +531,8 @@ create the Maintenance Shaft
   bundles to the bulkhead. Some of it pulses, faintly, in a rhythm that is
   not quite a heartbeat.
 
-create the trunk cables
+create the trunk cables aka cables, fiber, core cable, trunk
   a thing
-  aka cables, fiber, core cable, trunk
   scenery, plural, cuttable with the cable snips
   in the Maintenance Shaft
   states: live, severed
@@ -578,10 +551,9 @@ create the trunk cables
     phrase cable-cut
   end on
 
-create the Cargo Bay
+create the Cargo Bay aka bay
   a room
   in the Lower Deck
-  aka bay
   north to the Forward Corridor
   east to the Storage Annex
   south to the Cargo Hold through the cargo bulkhead
@@ -590,9 +562,8 @@ create the Cargo Bay
   Shipping containers in rows — and one row pried open and dragged around
   into a rough square. Somebody has been living in here.
 
-create the makeshift camp
-  a thing
-  aka camp, barricade
+create the makeshift camp aka camp, barricade
+  a thing, singular
   scenery
   in the Cargo Bay
 
@@ -600,36 +571,32 @@ create the makeshift camp
   barricade of crates arranged to watch the fore approach. Tidy. The work
   of somebody who expects to still be here next month.
 
-create the cargo bulkhead
-  a door, lockable with the cargo access code
-  aka bulkhead, keypad
+create the cargo bulkhead aka bulkhead, keypad
+  a door, singular, lockable with the cargo access code
 
   A reinforced bulkhead with a security keypad set into it. The display
   reads ENTER ACCESS CODE and has been reading it for years.
 
-create the Cargo Hold
+create the Cargo Hold aka deep hold
   a room
   in the Lower Deck
-  aka deep hold
   north to the Cargo Bay through the cargo bulkhead
 
   The inner hold. Sealed transport containers in ranks, Meridian stencils
   and biohazard trefoils on every face. The air tastes metallic, with
   something organic underneath.
 
-create the Storage Annex
+create the Storage Annex aka annex, storage
   a room
   in the Lower Deck
-  aka annex, storage
   west to the Cargo Bay
 
   Industrial shelving, floor to ceiling, picked over by somebody who knew
   what they were looking for. A yellow suit hangs from a hook by the door.
 
-create the Lower Mid Corridor
+create the Lower Mid Corridor aka mid corridor
   a room
   in the Lower Deck
-  aka mid corridor
   east to the Forward Corridor
   south to the Aft Corridor
   up to the Central Junction
@@ -640,9 +607,8 @@ create the Lower Mid Corridor
   half scraped away by decades of cargo handling. A ladder shaft goes up
   through a hatch in the ceiling.
 
-create the elevator
-  a thing
-  aka lift
+create the elevator aka lift
+  a thing, singular
   scenery
   in the Lower Mid Corridor
   states: broken, running
@@ -651,10 +617,9 @@ create the elevator
   is off and the drive cable has parted. Somebody removed the parts rather
   than the elevator.
 
-create the Cryo Bay
+create the Cryo Bay aka cryo
   a room, dark
   in the Lower Deck
-  aka cryo
   south to the Cryo Control Room
 
   Rows of cryo pods stacked three high, running away into the gloom
@@ -662,29 +627,26 @@ create the Cryo Bay
   inside. Fluid has leaked from cracked seals and pooled on the deck. Some
   status lights blink green. Most do not blink at all.
 
-create the Cryo Control Room
+create the Cryo Control Room aka cryo control
   a room
   in the Lower Deck
-  aka cryo control
   north to the Cryo Bay
 
   A small control room behind reinforced glass, looking down the length of
   the bay. Banks of monitors showing vital signs, most of them flat.
 
-create the Aft Corridor
+create the Aft Corridor aka aft
   a room
   in the Lower Deck
-  aka aft
   north to the Lower Mid Corridor
   south to the Engine Room
 
   The corridor narrows toward the stern. The deck plates are warm
   underfoot, and getting warmer. Something below is coming back to life.
 
-create the Engine Room
+create the Engine Room aka engineering
   a room
   in the Lower Deck
-  aka engineering
   north to the Aft Corridor
   east to the Reactor Room
 
@@ -692,10 +654,9 @@ create the Engine Room
   vibrates up through the deck plates and settles behind your eyes. A tool
   rack lines the far wall.
 
-create the Reactor Room
+create the Reactor Room aka reactor
   a room
   in the Lower Deck
-  aka reactor
   west to the Engine Room
 
   The core sits behind layered shielding, and you can feel it working — a
@@ -707,10 +668,9 @@ create the Reactor Room
 ## Where the crew worked. Two wings off a central junction.
 ## ===========================================================================
 
-create the Central Junction
+create the Central Junction aka junction
   a room
   in the Mid Deck
-  aka junction
   down to the Lower Mid Corridor
   up to the Upper Corridor
   west to the Lab Corridor
@@ -720,9 +680,8 @@ create the Central Junction
   wayfinding on every wall, the logo repeated until it stops meaning
   anything.
 
-create the corporate signage
-  a thing
-  aka signage, directory
+create the corporate signage aka signage, directory
+  a thing, singular
   scenery, readable
   in the Central Junction
 
@@ -735,10 +694,9 @@ create the corporate signage
       RESEARCH AND MEDICAL, PORT — HABITATION, STARBOARD
   end on
 
-create the Lab Corridor
+create the Lab Corridor aka lab hall
   a room
   in the Mid Deck
-  aka lab hall
   east to the Central Junction
   west to the Science Lab
   south to the Medbay
@@ -747,10 +705,9 @@ create the Lab Corridor
   in a rhythm just slow enough to notice. Something chemical hangs in the
   air.
 
-create the Science Lab
+create the Science Lab aka lab
   a room
   in the Mid Deck
-  aka lab
   east to the Lab Corridor
 
   Workbenches under a drift of equipment. Sealed sample containers in a
@@ -758,19 +715,17 @@ create the Science Lab
   patiently in standby. Several instruments have been smashed, thoroughly,
   by hand.
 
-create the Medbay
+create the Medbay aka medical, infirmary
   a room
   in the Mid Deck
-  aka medical, infirmary
   north to the Lab Corridor
 
   Treatment beds with restraints on them. A quarantine cell in the corner,
   its door standing open — bent outward, from the inside.
 
-create the Hab Corridor
+create the Hab Corridor aka hab
   a room
   in the Mid Deck
-  aka hab
   west to the Central Junction
   east to the Mess Hall
   south to the Library
@@ -778,20 +733,18 @@ create the Hab Corridor
   Warmer colors here, or they were once. A bulletin board with crew
   photographs pinned to it, curling at the corners.
 
-create the Mess Hall
+create the Mess Hall aka mess, canteen
   a room
   in the Mid Deck
-  aka mess, canteen
   west to the Hab Corridor
 
   Long tables bolted to the deck, trays still out from a meal nobody
   finished. A food fabrication unit stands against the far wall, dark.
   Motivational posters at eye level, everywhere you look.
 
-create the Library
+create the Library aka archive
   a room
   in the Mid Deck
-  aka archive
   north to the Hab Corridor
 
   Rows of data terminals — the ship's central archive. The screens glow
@@ -803,10 +756,9 @@ create the Library
 ## Small, cramped, and where the crew stopped being crew.
 ## ===========================================================================
 
-create the Upper Corridor
+create the Upper Corridor aka upper hall
   a room
   in the Upper Deck
-  aka upper hall
   down to the Central Junction
   south to the Crew Bunks
   east to the Captain's Cabin
@@ -815,10 +767,9 @@ create the Upper Corridor
   A narrow corridor with a low ceiling, pipes and conduit run openly
   overhead. It feels less like a ship up here and more like a submarine.
 
-create the Crew Bunks
+create the Crew Bunks aka bunks, quarters
   a room
   in the Upper Deck
-  aka bunks, quarters
   north to the Upper Corridor
   south to the Common Area
 
@@ -826,55 +777,49 @@ create the Crew Bunks
   into the wall beside it and dark staining on the mattress, and everybody
   after that slept somewhere else.
 
-create the Common Area
+create the Common Area aka common room
   a room
   in the Upper Deck
-  aka common room
   north to the Crew Bunks
 
   A cramped rec space. A viewport onto absolutely nothing. Furniture has
   been dragged against the starboard side and piled high, and a
   half-finished card game sits on the table where it was abandoned.
 
-create the Captain's Cabin
+create the Captain's Cabin aka cabin
   a room
   in the Upper Deck
-  aka cabin
   west to the Upper Corridor
 
   Modest quarters — more room than the bunks, but not by much. Framed
   photographs, a half-read book, dried flowers in a vase. A desk bolted to
   the bulkhead.
 
-create the bridge door
-  a door, lockable with the bridge keycard
-  aka security door
+create the bridge door aka security door
+  a door, singular, lockable with the bridge keycard
 
   A heavy security door with a card reader beside it. The reader blinks
   red, patiently, forever.
 
-create the Bridge
+create the Bridge aka command
   a room
   in the Upper Deck
-  aka command
   south to the Upper Corridor through the bridge door
 
   The nerve center. A wraparound console, the captain's chair, and a
   forward viewport full of stars. Unlike everywhere else on this ship,
   every screen up here is alive.
 
-create the security override panel
-  a thing
-  aka override panel, security panel, panel, security console, console
+create the security override panel aka override panel, security panel, panel, security console, console
+  a thing, singular
   scenery, overridable
   in the Bridge
 
   A security override console. From here, any door on the ship can be
   locked or unlocked. Powerful — and dangerous.
 
-create the escape pod hatch
-  a thing
-  aka pod, escape pod, escape hatch, emergency pod
+create the escape pod hatch aka pod, escape pod, escape hatch, emergency pod
+  a thing, singular
   scenery, launchable
   in the Bridge
 
@@ -885,86 +830,76 @@ create the escape pod hatch
 ## THINGS WORTH FINDING
 ## ===========================================================================
 
-create the hazmat suit
-  a thing
-  aka hazmat, yellow suit
+create the hazmat suit aka hazmat, yellow suit
+  a thing, singular
   wearable
   in the Storage Annex
 
   Yellow chem-bio suit with an integrated respirator. YOUR SAFETY IS OUR
   PRIORITY (TERMS APPLY).
 
-create the elevator parts
+create the elevator parts aka motor, drive cable
   a thing
-  aka motor, drive cable
   plural
   in the Storage Annex
 
   A motor assembly and a spool of drive cable, still in Meridian
   packaging. Exactly what is missing from the freight elevator.
 
-create the fabricator parts
+create the fabricator parts aka heating elements, cartridge
   a thing
-  aka heating elements, cartridge
   plural
   in the Storage Annex
 
   Replacement heating elements and a filtration cartridge for a food
   fabrication unit.
 
-create the multi-tool
-  a thing
-  aka tool, pliers, pry bar
+create the multi-tool aka tool, pliers, pry bar
+  a thing, singular
   in the Engine Room
 
   Folding multi-tool — pliers, driver heads, a short pry bar, a shorter
   blade. Standard salvage issue, which is to say: yours, eventually.
 
-create the security override tool
-  a thing
-  aka override tool, override, security tool, bypass, device
+create the security override tool aka override tool, override, security tool, bypass, device
+  a thing, singular
   in the Engine Room
 
   A handheld device for bypassing Meridian Solutions security locks. Red
   housing, single button, small display.
 
-create the cable snips
+create the cable snips aka snips, cutters
   a thing
-  aka snips, cutters
   plural
   in the Engine Room
 
   Heavy cutters rated for fiber and power conduit. The jaws are sharp and
   somebody kept them that way.
 
-create the stun baton
-  a thing
-  aka baton
+create the stun baton aka baton
+  a thing, singular
   in the Crew Bunks
 
   Security-grade stun baton, charge indicator glowing blue. Non-lethal,
   theoretically.
 
-create the eva suit
-  a thing
-  aka spacesuit, eva
+create the eva suit aka spacesuit, eva
+  a thing, singular
   wearable
   in the Crew Bunks
 
   A full extravehicular suit for hull work. Bulky, slow, and the only way
   anybody is getting back down that collar.
 
-create the medkit
-  a thing
-  aka medical kit, kit
+create the medkit aka medical kit, kit
+  a thing, singular
   in the Medbay
 
   Bandages, stimulants, and a full course of broad-spectrum anti-pathogen
   treatment. Somebody left in a hurry without it.
 
-create the data chip
-  a thing
-  aka chip, evidence
+create the data chip aka chip, evidence
+  a thing, singular
   concealed
   in the Mess Hall
   score evidence worth 10
@@ -979,10 +914,9 @@ create the data chip
       on both ends of that.
   end after
 
-create the captain's desk
-  a container, openable, lockable with the multi-tool, pryable
+create the captain's desk aka desk, drawer
+  a container, singular, openable, lockable with the multi-tool, pryable
   starts locked
-  aka desk, drawer
   scenery
   in the Captain's Cabin
   states: intact, forced
@@ -990,17 +924,15 @@ create the captain's desk
   Standard officer's desk, bolted down. The drawer has a simple mechanical
   lock, which is almost sweet.
 
-create the bridge keycard
-  a thing
-  aka keycard, access card
+create the bridge keycard aka keycard, access card
+  a thing, singular
   in the captain's desk
 
   A magnetic keycard stamped BRIDGE ACCESS — CAPTAIN ONLY, the logo
   embossed in silver because of course it is.
 
-create the captain's journal
-  a thing
-  aka journal, logbook
+create the captain's journal aka journal, logbook
+  a thing, singular
   readable
   in the Captain's Cabin
   score captains-truth worth 10
@@ -1025,9 +957,8 @@ create the captain's journal
       Day 856 — I can hear it thinking.
   end on
 
-create the cargo access code
-  a thing
-  aka access code, keypad code
+create the cargo access code aka access code, keypad code
+  a thing, singular
 
   A six-digit code on a scrap of packing label, in handwriting that was in
   a hurry.
@@ -1097,8 +1028,7 @@ define action launching
 ## Four people, and one system that would like you to think it is a person.
 ## ===========================================================================
 
-create Reed
-  aka engineer
+create Reed aka engineer
   a person, proper, passive
   pronouns they
   in the Engine Room
@@ -1107,8 +1037,7 @@ create Reed
   Wiry, in grease-dark coveralls, hands that have never once been clean.
   Practical eyes. Exhausted, and alert anyway.
 
-create Vasik
-  aka officer
+create Vasik aka officer
   a person, proper, guard
   pronouns she
   in the Common Area
@@ -1117,8 +1046,7 @@ create Vasik
   Sharp-featured, in a Meridian uniform that has been slept in for a long
   time. Eyes that price everything they land on, including you.
 
-create Okafor
-  aka prisoner
+create Okafor aka prisoner
   a person, proper, guard
   pronouns he
   in the Cargo Bay
@@ -1127,8 +1055,7 @@ create Okafor
   Built, watchful, in prison transport greys gone soft with wear. Somebody
   who learned patience the hard way and has plenty left.
 
-create Lis
-  aka crewman
+create Lis aka crewman
   a person, proper, wanderer with move-chance 30
   pronouns they
   in the Library
@@ -1138,9 +1065,8 @@ create Lis
   the pauses run long, the head tilts at angles heads do not choose. The
   eyes focus on nothing at all, and then on you.
 
-create the soms terminal
-  a thing
-  aka soms, terminal
+create the soms terminal aka soms, terminal
+  a thing, singular
   scenery
   in the Library
   states: helpful, manipulative, fragmenting, conflicted
@@ -1175,10 +1101,9 @@ end topics
 ## THE PLAYER
 ## ===========================================================================
 
-create the salvager
+create the salvager aka me, myself, self
   a person
   playable
-  aka me, myself, self
   starts in the Tug Cargo Hold
 
   Grey-market salvager. You crack cargo manifests, bypass security locks,
