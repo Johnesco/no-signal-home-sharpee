@@ -177,7 +177,7 @@
     {
       "assertions": {
         "contains": [
-          "You have scored 30 out of 60, earning you the rank of a Trespasser."
+          "You have scored 30 out of 60, earning you the rank of Trespasser."
         ]
       },
       "command": "score",

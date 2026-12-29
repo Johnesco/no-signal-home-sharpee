@@ -429,7 +429,7 @@ The panel accepts your input, considers it, and politely reverses it. SOMS is st
 An emergency escape pod hatch in the deck. The status indicator shows green — the pod is functional.
 
 > score
-You have scored 40 out of 60, earning you the rank of a Witness.
+You have scored 40 out of 60, earning you the rank of Witness.
 
 > open bridge door
 The bridge door is already open.
@@ -1094,7 +1094,7 @@ The escape pod hatch is fixed in place.
 I don't understand that.
 
 > score
-You have scored 40 out of 60, earning you the rank of a Witness.
+You have scored 40 out of 60, earning you the rank of Witness.
 
 > launch pod
 You seal the escape pod hatch and hit the launch control. The pod jolts free of The Stillwater with a bang that shakes your teeth.
